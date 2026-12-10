@@ -165,9 +165,17 @@
 36.355248,
 37.575017
 ],
+"Ankara, Türkiye": [
+32.85405,
+39.920776
+],
 "Antakya, Hatay, Türkiye": [
 36.164099,
 36.202557
+],
+"Antalya, Türkiye": [
+30.703024,
+36.886573
 ],
 "Anıttepe Kışlası, Çankaya/ANKARA, Çankaya, Ankara, Türkiye": [],
 "Anıttepe Mah. Gençlik Cad. Tuncer Sok. No:21, 06570 Çankaya/ANKARA, Çankaya, Ankara, Türkiye": [],
@@ -203,6 +211,10 @@
 36.300789,
 40.114067
 ],
+"Artuklu, Mardin, Türkiye": [
+40.72513,
+37.32098
+],
 "Arıcak, Elazığ, Türkiye": [
 40.134504,
 38.563431
@@ -210,6 +222,10 @@
 "Atabey, Isparta, Türkiye": [
 30.637407,
 37.950935
+],
+"Atakum, Samsun, Türkiye": [
+36.270465,
+41.332259
 ],
 "Atatürk Bulvarı No:98, Bakanlıklar/ANKARA, Çankaya, Ankara, Türkiye": [],
 "Atatürk Mah. 25... (bina yıkılıyor, yemek hizmeti geçici adreste), Merkez, Tunceli, Türkiye": [],
@@ -422,9 +438,21 @@
 35.857744,
 38.845821
 ],
+"Büyükşehir, Antalya, Türkiye": [
+30.703024,
+36.886573
+],
 "Büyükşehir, Balıkesir, Türkiye": [
 27.887979,
 39.647392
+],
+"Büyükşehir, Bursa, Türkiye": [
+29.067504,
+40.182573
+],
+"Büyükşehir, Diyarbakır, Türkiye": [
+40.174535,
+37.926837
 ],
 "Büyükşehir, Erzurum, Türkiye": [
 41.261693,
@@ -433,6 +461,10 @@
 "Büyükşehir, Eskişehir, Türkiye": [
 38.319131,
 38.348677
+],
+"Büyükşehir, Gaziantep, Türkiye": [
+37.373536,
+37.066245
 ],
 "Büyükşehir, Konya, Türkiye": [
 32.488073,
@@ -496,6 +528,10 @@
 36.244569
 ],
 "Deniz Mah. Ziya Gökalp Cad. No:37, Tece/Mezitli/MERSİN, Mezitli, Mersin, Türkiye": [],
+"Derecik, Hakkari, Türkiye": [
+44.311931,
+37.08128
+],
 "Dereli, Giresun, Türkiye": [
 38.449132,
 40.73904
@@ -520,6 +556,10 @@
 27.268484,
 37.369687
 ],
+"Digor, Kars, Türkiye": [
+43.411947,
+40.376509
+],
 "Dikmen, Sinop, Türkiye": [
 35.265057,
 41.651624
@@ -531,6 +571,10 @@
 "Diyadin, Ağrı, Türkiye": [
 43.671203,
 39.539769
+],
+"Diyarbakır, Türkiye": [
+40.236354,
+37.916222
 ],
 "Diğor, Kars, Türkiye": [
 43.411947,
@@ -590,6 +634,10 @@
 40.873831
 ],
 "Eceabaat, Çanakkale, Türkiye": [],
+"Eceabat, Çanakkale, Türkiye": [
+26.359097,
+40.185214
+],
 "Edremit, Balıkesir, Türkiye": [
 27.015684,
 39.593835
@@ -790,6 +838,10 @@
 25.908462,
 40.200387
 ],
+"Gölbaşı, Adıyaman, Türkiye": [
+37.635349,
+37.788597
+],
 "Gölbaşı, Ankara, Türkiye": [
 32.806665,
 39.792529
@@ -986,6 +1038,10 @@
 40.927948
 ],
 "Kalkın Köyü Darıderesi Mevkii, Akçakoca/DÜZCE, Akçakoca, Düzce, Türkiye": [],
+"Kaman, Kırşehir, Türkiye": [
+33.724396,
+39.358898
+],
 "Kandıra, Kocaeli, Türkiye": [
 30.15233,
 41.070391
@@ -1095,11 +1151,19 @@
 26.630306,
 40.854879
 ],
+"Keşap, Giresun, Türkiye": [
+38.513856,
+40.915148
+],
 "Kiraz, İzmir, Türkiye": [
 28.201579,
 38.230372
 ],
 "Kirazlı Mah. Uludağ Oteller Bölgesi, Osmangazi/BURSA (Bursa'ya 32 km), Osmangazi, Bursa, Türkiye": [],
+"Kiğı, Bingöl, Türkiye": [
+40.349628,
+39.310367
+],
 "Konya Yolu 22.Km No:6, Gölbaşı/ANKARA, Gölbaşı, Ankara, Türkiye": [],
 "Konya, Türkiye": [
 32.492438,
@@ -1504,6 +1568,7 @@
 42.361879,
 37.548722
 ],
+"Merkeze Bağlı Taşra, Ankara, Türkiye": [],
 "Merzifon, Amasya, Türkiye": [
 35.463538,
 40.872139
@@ -1541,6 +1606,10 @@
 41.279681
 ],
 "Muslihittin Mah. Cevizli Sok. No:6, Menteşe/MUĞLA, Menteşe, Muğla, Türkiye": [],
+"Mustafakemalpaşa, Bursa, Türkiye": [
+28.413271,
+40.035048
+],
 "Mut, Mersin, Türkiye": [
 33.437263,
 36.643421
@@ -1589,6 +1658,10 @@
 "Olur, Erzurum, Türkiye": [
 42.133243,
 40.826818
+],
+"Ordu, Türkiye": [
+37.408276,
+40.829257
 ],
 "Orduzu Mah. Elazığ Cad. No:58/2 (Bölge Trafik Şb.Md. arkası), Battalgazi/MALATYA, Battalgazi, Malatya, Türkiye": [],
 "Orhangazi, Bursa, Türkiye": [
@@ -1727,6 +1800,10 @@
 "Samandağ, Hatay, Türkiye": [
 35.979937,
 36.08516
+],
+"Samsat, Adıyaman, Türkiye": [
+38.480917,
+37.578498
 ],
 "Sanayi Mah. E-90 Karayolu üzeri, Emniyet Müdürlüğü Bahçesinde, AKSARAY, Merkez, Aksaray, Türkiye": [],
 "Sandıklı, Afyonkarahisar, Türkiye": [
@@ -1966,6 +2043,10 @@
 "Tosya, Kastamonu, Türkiye": [
 34.038608,
 41.016496
+],
+"Trabzon, Türkiye": [
+39.730146,
+41.00546
 ],
 "Turgutlu, Manisa, Türkiye": [
 27.707173,
@@ -2237,6 +2318,10 @@
 34.484796,
 38.174971
 ],
+"Çine, Aydın, Türkiye": [
+28.06231,
+37.612472
+],
 "Çiçekdağı, Kırşehir, Türkiye": [
 34.415803,
 39.603596
@@ -2260,6 +2345,10 @@
 "Çüngüş, Diyarbakır, Türkiye": [
 39.28817,
 38.211743
+],
+"Çıldır, Ardahan, Türkiye": [
+43.134999,
+41.126869
 ],
 "Ödemiş, İzmir, Türkiye": [
 27.965566,
@@ -2335,6 +2424,10 @@
 34.471011,
 40.730691
 ],
+"İslahiye, Gaziantep, Türkiye": [
+36.636868,
+37.030679
+],
 "İsmetpaşa Mah. Atikhisar Cad. 88/1, ÇANAKKALE, Merkez, Çanakkale, Türkiye": [],
 "İspir, Erzurum, Türkiye": [
 40.999961,
@@ -2358,6 +2451,10 @@
 "Şahinbey, Gaziantep, Türkiye": [
 37.379401,
 37.05759
+],
+"Şanlıurfa, Türkiye": [
+39.040817,
+37.25952
 ],
 "Şaphane, Kütahya, Türkiye": [
 29.219954,

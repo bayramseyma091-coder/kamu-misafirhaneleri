@@ -7,7 +7,7 @@
    "name": "urn:ogc:def:crs:EPSG::4326"
   }
  },
- "guncelleme": "2026-11-03T08:07:17+00:00",
+ "guncelleme": "2026-12-10T19:36:58+00:00",
  "features": [
   {
    "type": "Feature",
@@ -264,6 +264,31 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     37.635349,
+     37.788597
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-36E878508D",
+    "tesisAdi": "Gölbaşı Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Adıyaman",
+    "ilce": "Gölbaşı",
+    "adres": "",
+    "telefon": "",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "ilce"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      38.621718,
      37.786072
     ]
@@ -294,14 +319,14 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-0EB9FAC4D5",
-    "tesisAdi": "Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-3A07BA398D",
+    "tesisAdi": "Adıyaman SANKO Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Adıyaman",
     "ilce": "Merkez",
     "adres": "",
-    "telefon": "0416 214 24 11",
+    "telefon": "0416 202 24 68",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -339,13 +364,38 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     38.480917,
+     37.578498
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-7239E05D0F",
+    "tesisAdi": "Samsat Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Adıyaman",
+    "ilce": "Samsat",
+    "adres": "",
+    "telefon": "",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "ilce"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      38.619433,
      38.029133
     ]
    },
    "properties": {
-    "tesisId": "KM-CE72BC55E6",
-    "tesisAdi": "Hüseyin Çelik Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-9F51A14C7B",
+    "tesisAdi": "Sincik Hüseyin Çelik Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Adıyaman",
@@ -376,7 +426,7 @@
     "il": "Adıyaman",
     "ilce": "Tut",
     "adres": "",
-    "telefon": "0416 441 28 00",
+    "telefon": "0416 441 27 69",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -494,8 +544,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-851E14DD4D",
-    "tesisAdi": "Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-B767AA7FF4",
+    "tesisAdi": "Afyonkarahisar Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Afyonkarahisar",
@@ -876,7 +926,7 @@
     "il": "Amasya",
     "ilce": "Taşova",
     "adres": "",
-    "telefon": "0358 312 13 20",
+    "telefon": "0358 312 24 11",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -994,8 +1044,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-191E94FC9D",
-    "tesisAdi": "Gölbaşı 75. Yıl Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-7E5D2DFC63",
+    "tesisAdi": "Gölbaşı Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Ankara",
@@ -1164,6 +1214,31 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     32.85405,
+     39.920776
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-8713EF8133",
+    "tesisAdi": "Başkent Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Ankara",
+    "ilce": "Merkeze Bağlı Taşra",
+    "adres": "",
+    "telefon": "0312 212 96 40",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "il"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      31.350345,
      40.188822
     ]
@@ -1319,31 +1394,6 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-48CC99FF9B",
-    "tesisAdi": "Başkent Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Ankara",
-    "ilce": "Yenimahalle",
-    "adres": "",
-    "telefon": "0312 212 96 40",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     32.808779,
-     39.966106
-    ]
-   },
-   "properties": {
     "tesisId": "KM-0A772E7BA6",
     "tesisAdi": "MSB Sivil Memur Misafirhanesi (Akköprü Tesisleri)",
     "bakanlik": "Millî Savunma Bakanlığı",
@@ -1426,7 +1476,7 @@
     "il": "Ankara",
     "ilce": "Çamlıdere",
     "adres": "",
-    "telefon": "0312 753 13 98",
+    "telefon": "0312 753 13 25",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -1814,6 +1864,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     30.703024,
+     36.886573
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-869C3EEC94",
+    "tesisAdi": "Antalya Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Antalya",
+    "ilce": "Büyükşehir",
+    "adres": "",
+    "telefon": "0242 503 23 04",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "ilce"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.703024,
+     36.886573
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-B20B1A0435",
+    "tesisAdi": "Konyaaltı Mehmet Zeki Balcı Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Antalya",
+    "ilce": "Büyükşehir",
+    "adres": "",
+    "telefon": "0242 229 14 31",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "il"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      29.987615,
      36.244569
     ]
@@ -1889,56 +1989,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     30.714991,
-     36.91763
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-ACC26DF36E",
-    "tesisAdi": "Antalya Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Antalya",
-    "ilce": "Kepez",
-    "adres": "",
-    "telefon": "0242 227 11 43",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     30.650365,
-     36.872613
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-86DB6738DA",
-    "tesisAdi": "Konyaaltı Mehmet Zeki Balcı Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Antalya",
-    "ilce": "Konyaaltı",
-    "adres": "",
-    "telefon": "0242 229 14 31",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      30.650365,
      36.872613
     ]
@@ -1977,31 +2027,6 @@
     "ilce": "Korkuteli",
     "adres": "",
     "telefon": "0242 643 22 40",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     30.285842,
-     36.366905
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-6075582188",
-    "tesisAdi": "Kumluca Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Antalya",
-    "ilce": "Kumluca",
-    "adres": "",
-    "telefon": "0242 887 59 55",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -2094,8 +2119,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-CC9C418962",
-    "tesisAdi": "Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-69AF7F2903",
+    "tesisAdi": "Ardahan Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Ardahan",
@@ -2152,6 +2177,31 @@
     "ilce": "Posof",
     "adres": "",
     "telefon": "0478 511 22 69",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "ilce"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.134999,
+     41.126869
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-089C7432A3",
+    "tesisAdi": "Çıldır Prof. Dr. Esfender Korkmaz Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Ardahan",
+    "ilce": "Çıldır",
+    "adres": "",
+    "telefon": "0478 311 22 50",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -2564,6 +2614,31 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     28.06231,
+     37.612472
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-BE55437794",
+    "tesisAdi": "Çine Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Aydın",
+    "ilce": "Çine",
+    "adres": "",
+    "telefon": "0256 503 48 09",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "ilce"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      43.671203,
      39.539769
     ]
@@ -2644,8 +2719,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-57E6738A9E",
-    "tesisAdi": "Burçin Uysal Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-972B29B78E",
+    "tesisAdi": "Ağrı Burçin Uysal Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Ağrı",
@@ -2669,8 +2744,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-FEDBEF0B87",
-    "tesisAdi": "Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-575107A8BD",
+    "tesisAdi": "Ağrı Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Ağrı",
@@ -2869,14 +2944,14 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-4BE2045407",
-    "tesisAdi": "Büyükşehir Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-22F69C5278",
+    "tesisAdi": "Balıkesir Karesibey Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Balıkesir",
     "ilce": "Büyükşehir",
     "adres": "",
-    "telefon": "0266 549 10 10",
+    "telefon": "0266 245 56 66",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -2894,14 +2969,14 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-6FA265F45E",
-    "tesisAdi": "Karesibey Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-0E985C8885",
+    "tesisAdi": "Balıkesir Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Balıkesir",
     "ilce": "Büyükşehir",
     "adres": "",
-    "telefon": "0266 245 56 66",
+    "telefon": "0266 549 10 10",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -2944,8 +3019,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-53FA054AC6",
-    "tesisAdi": "Altınoluk Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-73B0ED10B2",
+    "tesisAdi": "Edremit Altınoluk Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Balıkesir",
@@ -3094,8 +3169,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-BC1F4F318A",
-    "tesisAdi": "AmasraÖğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-7F72F1DFAF",
+    "tesisAdi": "Amasra Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Bartın",
@@ -3394,8 +3469,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-16BA807DB1",
-    "tesisAdi": "Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-25D759B585",
+    "tesisAdi": "Bozüyük Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Bilecik",
@@ -3444,8 +3519,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-0E15A550F3",
-    "tesisAdi": "Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-4131288A1B",
+    "tesisAdi": "Bilecik Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Bilecik",
@@ -3494,8 +3569,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-EAAA878250",
-    "tesisAdi": "Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-0308191F7C",
+    "tesisAdi": "Pazaryeri Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Bilecik",
@@ -3544,14 +3619,14 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-FE8D8F4DFD",
-    "tesisAdi": "Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-42A27E9995",
+    "tesisAdi": "Yenipazar Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Bilecik",
     "ilce": "Yenipazar",
     "adres": "",
-    "telefon": "0228 431 22 72",
+    "telefon": "0228 431 23 11",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -3569,8 +3644,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-C3E8F26EE9",
-    "tesisAdi": "Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-9C2E785BAA",
+    "tesisAdi": "İnhisar Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Bilecik",
@@ -3626,7 +3701,7 @@
     "il": "Bingöl",
     "ilce": "Karlıova",
     "adres": "",
-    "telefon": "0426 511 20 54",
+    "telefon": "0426 511 20 55",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -3645,11 +3720,11 @@
    },
    "properties": {
     "tesisId": "KM-87C18077E7",
-    "tesisAdi": "Kığı Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisAdi": "Kiğı Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Bingöl",
-    "ilce": "Kığı",
+    "ilce": "Kiğı",
     "adres": "",
     "telefon": "0426 311 21 72",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
@@ -3744,8 +3819,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-DA260F783A",
-    "tesisAdi": "Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-4562F68177",
+    "tesisAdi": "Adilcevaz Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Bitlis",
@@ -3769,8 +3844,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-C5D154FE0F",
-    "tesisAdi": "Selçuklu Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-17CC723C69",
+    "tesisAdi": "Ahlat Selçuklu Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Bitlis",
@@ -3844,8 +3919,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-85F9A6E396",
-    "tesisAdi": "Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-7946551262",
+    "tesisAdi": "Bitlis Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Bitlis",
@@ -3994,14 +4069,14 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-07A58FDD58",
-    "tesisAdi": "Solmaz Ahmet Baysal Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-179BAC11A9",
+    "tesisAdi": "Bolu Solmaz-Ahmet Baysal Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Bolu",
     "ilce": "Merkez",
     "adres": "",
-    "telefon": "0374 217 53 93",
+    "telefon": "0374 255 15 14",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -4094,14 +4169,14 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-BA727759AE",
-    "tesisAdi": "Mehmet Akif Ersoy Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-44D67E7FE0",
+    "tesisAdi": "Burdur Merkez Mehmet Akif Ersoy Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Burdur",
     "ilce": "Merkez",
     "adres": "",
-    "telefon": "0248 233 36 34",
+    "telefon": "0248 502 02 15",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -4130,6 +4205,31 @@
     "kaynakUrl": "https://www.burdur.pol.tr/sube-mudurlukleri (RESMİ)",
     "kaynakKodu": "manuel",
     "dogrulama": "KISMEN DOĞRULANDI - varlığı kesin",
+    "not": "",
+    "konumKaynagi": "ilce"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.067504,
+     40.182573
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-43F51B78FE",
+    "tesisAdi": "Osmangazi Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Bursa",
+    "ilce": "Büyükşehir",
+    "adres": "",
+    "telefon": "0224 224 21 62",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
     "not": "",
     "konumKaynagi": "ilce"
    }
@@ -4189,56 +4289,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     29.502691,
-     40.073426
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-A2F7E52194",
-    "tesisAdi": "Mustafakemalpaşa Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Bursa",
-    "ilce": "M.Kemalpaşa",
-    "adres": "",
-    "telefon": "0224 614 10 33",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     29.155172,
-     39.678424
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-B370A68BC1",
-    "tesisAdi": "Bursa Osmangazi Merkez Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Bursa",
-    "ilce": "Merkez",
-    "adres": "",
-    "telefon": "0224 224 21 62",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      28.883793,
      40.375258
     ]
@@ -4252,6 +4302,31 @@
     "ilce": "Mudanya",
     "adres": "",
     "telefon": "0224 544 94 84",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "ilce"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.413271,
+     40.035048
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-99F1BF2038",
+    "tesisAdi": "Mustafakemalpaşa Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Bursa",
+    "ilce": "Mustafakemalpaşa",
+    "adres": "",
+    "telefon": "0552 033 99 89",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -4369,14 +4444,14 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-83FCA05A12",
-    "tesisAdi": "Denizli 80 Yıl Öğretmenevi İktisadi İşletmesi ve Akşam Sanat Okuluı",
+    "tesisId": "KM-C61B16B928",
+    "tesisAdi": "Pamukkale 80. Yıl Öğretmenevi İktisadi İşletmesi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Denizli",
     "ilce": "Pamukkale",
     "adres": "",
-    "telefon": "0258 266 31 35",
+    "telefon": "0258 266 31 34",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -4451,7 +4526,57 @@
     "il": "Diyarbakır",
     "ilce": "Bismil",
     "adres": "",
-    "telefon": "0412 415 30 76",
+    "telefon": "0412 415 30 48",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "ilce"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     40.236354,
+     37.916222
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-1F0FDEF5B6",
+    "tesisAdi": "Büyükşehir Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Diyarbakır",
+    "ilce": "Büyükşehir",
+    "adres": "",
+    "telefon": "0412 262 29 89",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "il"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     40.174535,
+     37.926837
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-C8344E4575",
+    "tesisAdi": "Yenişehir Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Diyarbakır",
+    "ilce": "Büyükşehir",
+    "adres": "",
+    "telefon": "0412 223 91 91",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -4526,7 +4651,7 @@
     "il": "Diyarbakır",
     "ilce": "Eğil",
     "adres": "",
-    "telefon": "0412 581 21 10",
+    "telefon": "0412 502 30 30",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -4551,7 +4676,7 @@
     "il": "Diyarbakır",
     "ilce": "Hazro",
     "adres": "",
-    "telefon": "0546 546 76 21",
+    "telefon": "0412 671 28 48",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -4569,8 +4694,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-5A89D79BE7",
-    "tesisAdi": "Şehit Orhan Korkmaz Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-C0FE20B364",
+    "tesisAdi": "Kulp Şehit Orhan Korkmaz Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Diyarbakır",
@@ -4656,56 +4781,6 @@
     "kaynakKodu": "manuel",
     "dogrulama": "DOĞRULANDI - vilayetler.gov.tr resmi site",
     "not": "Bakanlığın kendi merkezi misafirhanesi yok; İl Özel İdareleri Birliği'nin 14 VE Hotels tesisi kullanılıyor.",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     40.229899,
-     37.920046
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-C24FD5C145",
-    "tesisAdi": "Diyarbakır Büyükşehir Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Diyarbakır",
-    "ilce": "Yenişehir",
-    "adres": "",
-    "telefon": "0412 262 29 89",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     40.229899,
-     37.920046
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-E414A5C8DD",
-    "tesisAdi": "Yenişehir Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Diyarbakır",
-    "ilce": "Yenişehir",
-    "adres": "",
-    "telefon": "0412 223 91 91",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
     "konumKaynagi": "ilce"
    }
   },
@@ -4926,7 +5001,7 @@
     "il": "Edirne",
     "ilce": "Keşan",
     "adres": "",
-    "telefon": "0284 715 32 00",
+    "telefon": "0284 714 32 55",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -5289,31 +5364,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     40.021676,
-     39.971948
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-B752C6C5A1",
-    "tesisAdi": "Otlukbeli Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Erzincan",
-    "ilce": "Otlukbeli",
-    "adres": "",
-    "telefon": "0446 361 21 79",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      38.768175,
      39.902753
     ]
@@ -5339,31 +5389,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     40.383,
-     39.776487
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-BAF5AE5BBB",
-    "tesisAdi": "Tercan Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Erzincan",
-    "ilce": "Tercan",
-    "adres": "",
-    "telefon": "0446 441 30 84",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      40.037184,
      39.804082
     ]
@@ -5376,57 +5401,7 @@
     "il": "Erzincan",
     "ilce": "Çayırlı",
     "adres": "",
-    "telefon": "0446 311 20 53",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     39.701031,
-     39.710115
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-7C88604BA5",
-    "tesisAdi": "Üzümlü Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Erzincan",
-    "ilce": "Üzümlü",
-    "adres": "",
-    "telefon": "0446 411 24 11",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     38.556529,
-     39.472172
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-AD31979CFB",
-    "tesisAdi": "İliç Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Erzincan",
-    "ilce": "İliç",
-    "adres": "",
-    "telefon": "0551 233 36 22",
+    "telefon": "0446 311 23 50",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -5469,8 +5444,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-8D3C68A013",
-    "tesisAdi": "Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-DABA7980CC",
+    "tesisAdi": "Erzurum Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Erzurum",
@@ -5869,14 +5844,14 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-3320DA1DA0",
-    "tesisAdi": "Şenkaya Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-C71AAC5CC5",
+    "tesisAdi": "Şenkaya Süheyla Sıtkı Alp Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Erzurum",
     "ilce": "Şenkaya",
     "adres": "",
-    "telefon": "0442 861 25 11",
+    "telefon": "0442 861 24 11",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -5964,19 +5939,19 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     36.636868,
-     37.030679
+     37.373536,
+     37.066245
     ]
    },
    "properties": {
-    "tesisId": "KM-165477F79A",
-    "tesisAdi": "Sabancı Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-C33C49B37A",
+    "tesisAdi": "Gaziantep Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Gaziantep",
-    "ilce": "Islahiye",
+    "ilce": "Büyükşehir",
     "adres": "",
-    "telefon": "0552 806 31 00",
+    "telefon": "444 91 27",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -6064,19 +6039,19 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     37.379401,
-     37.05759
+     36.636868,
+     37.030679
     ]
    },
    "properties": {
-    "tesisId": "KM-CA4504A13F",
-    "tesisAdi": "Şahinbey Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-10A5157D9C",
+    "tesisAdi": "İslahiye Merinos Ali Erdemoğlu Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Gaziantep",
-    "ilce": "Şahinbey",
+    "ilce": "İslahiye",
     "adres": "",
-    "telefon": "0342 231 31 10",
+    "telefon": "0342 507 27 07",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -6119,8 +6094,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-D2CCA022B8",
-    "tesisAdi": "Alucra Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-59D76D65E3",
+    "tesisAdi": "Alucra Filiz Bulutçu Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
@@ -6144,8 +6119,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-B17E3A1CB2",
-    "tesisAdi": "Bulancak Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-52CA010B80",
+    "tesisAdi": "Bulancak Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
@@ -6169,8 +6144,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-9618E1C0EC",
-    "tesisAdi": "Dereli Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-8DAD55751F",
+    "tesisAdi": "Dereli Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
@@ -6194,8 +6169,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-CADA61C96F",
-    "tesisAdi": "Doğankent Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-5F23F0A898",
+    "tesisAdi": "Doğankent Harşit 15 Temmuz Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
@@ -6219,8 +6194,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-CE33971F6B",
-    "tesisAdi": "Espiye Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-1E9396BAC3",
+    "tesisAdi": "Espiye Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
@@ -6244,8 +6219,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-A01EAA642A",
-    "tesisAdi": "Eynesil Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-E7A5F7E657",
+    "tesisAdi": "Eynesil Sabancı Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
@@ -6269,8 +6244,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-11B5747E75",
-    "tesisAdi": "Görele Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-BA639EBC39",
+    "tesisAdi": "Görele Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
@@ -6294,12 +6269,12 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-1901138738",
-    "tesisAdi": "Keşap Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-FBD3B61471",
+    "tesisAdi": "Keşap Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
-    "ilce": "Kesap",
+    "ilce": "Keşap",
     "adres": "",
     "telefon": "0454 641 43 56",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
@@ -6319,8 +6294,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-B8C2671CAE",
-    "tesisAdi": "Merkez Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-337B175E87",
+    "tesisAdi": "Giresun Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
@@ -6369,8 +6344,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-6C4BB07F03",
-    "tesisAdi": "Piraziz Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-6E5E289FA2",
+    "tesisAdi": "Piraziz Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
@@ -6394,8 +6369,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-0A9DC3368D",
-    "tesisAdi": "Tirebolu Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-3258CA45AF",
+    "tesisAdi": "Tirebolu Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
@@ -6419,8 +6394,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-607CE389E7",
-    "tesisAdi": "Yağlıdere Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-8E44FC895E",
+    "tesisAdi": "Yağlıdere Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
@@ -6444,8 +6419,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-88C4DDD854",
-    "tesisAdi": "Çamoluk Çamoluk Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-F134E7DCFE",
+    "tesisAdi": "Çamoluk Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
@@ -6469,8 +6444,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-3833B4442A",
-    "tesisAdi": "Şebinkarahisar Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-E3F9379AF7",
+    "tesisAdi": "Şebinkarahisar Hüseyin Hüsnü Tekışık Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Giresun",
@@ -6544,8 +6519,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-7F83365541",
-    "tesisAdi": "Merkez/ Fevzi Ataç Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-79C9AFD75B",
+    "tesisAdi": "Gümüşhane Fevzi Ataç Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Gümüşhane",
@@ -6620,13 +6595,38 @@
    },
    "properties": {
     "tesisId": "KM-D8DF914F0E",
-    "tesisAdi": "Şiran/ Beşbinaz Şeker Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisAdi": "Şiran Beşbinaz Şeker Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Gümüşhane",
     "ilce": "Şiran",
     "adres": "",
     "telefon": "0456 511 78 42",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "ilce"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.311931,
+     37.08128
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-9AADD21F51",
+    "tesisAdi": "Derecik Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Hakkari",
+    "ilce": "Derecik",
+    "adres": "",
+    "telefon": "0438 502 03 74",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -6726,7 +6726,7 @@
     "il": "Hakkari",
     "ilce": "Çukurca",
     "adres": "",
-    "telefon": "0542 698 49 83",
+    "telefon": "0438 511 26 27",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -6819,8 +6819,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-BA95C629B3",
-    "tesisAdi": "Arsuz Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-B8F5C69822",
+    "tesisAdi": "Hatay Arsuz Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Hatay",
@@ -6951,7 +6951,7 @@
     "il": "Hatay",
     "ilce": "Kırıkhan",
     "adres": "",
-    "telefon": "0326 344 18 98",
+    "telefon": "0326 344 34 44",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -7144,8 +7144,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-AC43393F68",
-    "tesisAdi": "Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-7A9883DDA3",
+    "tesisAdi": "Isparta Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Isparta",
@@ -7251,7 +7251,7 @@
     "il": "Iğdır",
     "ilce": "Merkez",
     "adres": "",
-    "telefon": "0476 227 67 15",
+    "telefon": "0476 502 18 81",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -7344,8 +7344,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-4DFDC234A4",
-    "tesisAdi": "Şehit Hakan Taşgıt Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-B3EF6C0F8B",
+    "tesisAdi": "Andırın Şehit Hakan Taşgıt Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kahramanmaraş",
@@ -7369,8 +7369,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-8B2065C856",
-    "tesisAdi": "Şehit Hanifi Çakallıoğlu Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-5B0FC3FD09",
+    "tesisAdi": "Dulkadiroğlu Şehit Hanifi Çakallıoğlu Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kahramanmaraş",
@@ -7426,7 +7426,7 @@
     "il": "Kahramanmaraş",
     "ilce": "Elbistan",
     "adres": "",
-    "telefon": "0344 415 30 25",
+    "telefon": "0344 502 54 06",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -7444,8 +7444,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-F4E52F8484",
-    "tesisAdi": "Prf. Dr. Mehmet Sağlam Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-E8959DE7F1",
+    "tesisAdi": "Göksun Prof. Dr. Mehmet Sağlam Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kahramanmaraş",
@@ -7551,7 +7551,7 @@
     "il": "Karabük",
     "ilce": "Eflani",
     "adres": "",
-    "telefon": "0370 461 20 44",
+    "telefon": "0546 919 90 78",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -7564,17 +7564,17 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     32.623115,
-     41.19554
+     32.346724,
+     41.261127
     ]
    },
    "properties": {
-    "tesisId": "KM-4BB7EE8F0E",
-    "tesisAdi": "Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-B0F76BD32E",
+    "tesisAdi": "Karabük Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Karabük",
-    "ilce": "Karabük",
+    "ilce": "Merkez",
     "adres": "",
     "telefon": "0370 415 24 11",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
@@ -7619,8 +7619,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-0A42441918",
-    "tesisAdi": "Safranbolu Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-57B799D999",
+    "tesisAdi": "Safranbolu Sunal Tülbentçi Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Karabük",
@@ -7644,8 +7644,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-4C5D52C96E",
-    "tesisAdi": "Karaman Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-558215225E",
+    "tesisAdi": "Karaman Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Karaman",
@@ -7699,7 +7699,7 @@
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kars",
-    "ilce": "Diğor",
+    "ilce": "Digor",
     "adres": "",
     "telefon": "0474 311 21 02",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
@@ -7844,8 +7844,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-0A06A0B9A7",
-    "tesisAdi": "Selim Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-49F7F44E30",
+    "tesisAdi": "Selim Celal Aras Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kars",
@@ -7944,8 +7944,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-18E5141F91",
-    "tesisAdi": "Şehit Şerifebacı Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-6F9EF314A3",
+    "tesisAdi": "Kastamonu Şehit Şerifebacı Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kastamonu",
@@ -8119,14 +8119,14 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-D35CD093AC",
-    "tesisAdi": "Şenpazarı Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-087C9EC356",
+    "tesisAdi": "Şenpazar Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kastamonu",
     "ilce": "Şenpazar",
     "adres": "",
-    "telefon": "0539 241 79 70",
+    "telefon": "0366 788 14 13",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -8169,8 +8169,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-378533BDD8",
-    "tesisAdi": "Muammer Bakkaloğlu Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-D7011054ED",
+    "tesisAdi": "Develi Muammer Bakkaloğlu Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kayseri",
@@ -8244,8 +8244,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-87E3033909",
-    "tesisAdi": "Şehit Soner Akbulut Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-F3A18792E1",
+    "tesisAdi": "Pınarbaşı Şehit Soner Akbulut Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kayseri",
@@ -8319,14 +8319,14 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-6BF89CCD41",
-    "tesisAdi": "Kilis Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-A152B88A0C",
+    "tesisAdi": "Kilis Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kilis",
     "ilce": "Merkez",
     "adres": "",
-    "telefon": "0348 813 11 78",
+    "telefon": "0348 813 38 34",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -8519,8 +8519,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-CDE611063A",
-    "tesisAdi": "Akşehir Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-F17D353801",
+    "tesisAdi": "Akşehir Şehit Nebi Arslan Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Konya",
@@ -8594,8 +8594,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-CB7DC45055",
-    "tesisAdi": "Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-BD9BEAF84F",
+    "tesisAdi": "Konya Merkez Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Konya",
@@ -8619,8 +8619,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-8D6FADB003",
-    "tesisAdi": "Mevlana Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-A1BC0F5429",
+    "tesisAdi": "Konya Mevlana Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Konya",
@@ -8644,8 +8644,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-C9E873523B",
-    "tesisAdi": "Cihanbeyli 75. Yıl Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-7BC6B84A20",
+    "tesisAdi": "Cihanbeyli Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Konya",
@@ -8819,14 +8819,14 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-6BA4800A18",
-    "tesisAdi": "KarapınarÖğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-01DEB61A5D",
+    "tesisAdi": "Karapınar Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Konya",
     "ilce": "Karapınar",
     "adres": "",
-    "telefon": "0332 755 22 99",
+    "telefon": "0332 755 33 27",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -8944,8 +8944,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-963177BE9A",
-    "tesisAdi": "Tuzlukçu Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-38965A04E1",
+    "tesisAdi": "Tuzlukçu 15 Temmuz Şehitleri Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Konya",
@@ -9019,8 +9019,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-36D9FB816D",
-    "tesisAdi": "Emet Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-E8F47A2F21",
+    "tesisAdi": "Emet Gülten-Cevdet Dayıoğlu Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kütahya",
@@ -9069,8 +9069,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-E0E8A59412",
-    "tesisAdi": "Kütahya Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-2C5BD90549",
+    "tesisAdi": "Kütahya Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kütahya",
@@ -9176,7 +9176,7 @@
     "il": "Kütahya",
     "ilce": "Tavşanlı",
     "adres": "",
-    "telefon": "0274 614 10 64",
+    "telefon": "0274 614 43 34",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -9276,7 +9276,7 @@
     "il": "Kırklareli",
     "ilce": "Merkez",
     "adres": "",
-    "telefon": "0554 012 77 52",
+    "telefon": "0288 214 24 11",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -9319,8 +9319,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-478693AE64",
-    "tesisAdi": "Şehit Pilot Komiser Gökhun Mete Altunbaş Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-CD3FB3DFF7",
+    "tesisAdi": "Keskin Şehit Pilot Komiser Gökhun Mete Altunbaş Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kırıkkale",
@@ -9344,8 +9344,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-31DD156BE2",
-    "tesisAdi": "Kırıkkale Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-49784067D3",
+    "tesisAdi": "Kırıkkale Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kırıkkale",
@@ -9389,13 +9389,38 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     33.724396,
+     39.358898
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-A314AD2F0C",
+    "tesisAdi": "Kaman Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Kırşehir",
+    "ilce": "Kaman",
+    "adres": "",
+    "telefon": "0386 502 22 40",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "ilce"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      34.160559,
      39.146114
     ]
    },
    "properties": {
-    "tesisId": "KM-A62D7B0986",
-    "tesisAdi": "Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-3DFDA415B7",
+    "tesisAdi": "Kırşehir Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kırşehir",
@@ -9444,8 +9469,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-A4735403F4",
-    "tesisAdi": "Sabancı Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-BBD3530333",
+    "tesisAdi": "Mucur Sabancı Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kırşehir",
@@ -9469,8 +9494,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-BD5C026BD8",
-    "tesisAdi": "Şehit Yücel Yılmaz Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-995490F244",
+    "tesisAdi": "Çiçekdağı Şehit Yücel Yılmaz Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Kırşehir",
@@ -9494,8 +9519,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-C7F2188BF4",
-    "tesisAdi": "Şehit Hüsnü Bilgiç Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-C5B88DEBBC",
+    "tesisAdi": "Arapgir Şehit Hüsnü BİLGİÇ Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Malatya",
@@ -9669,8 +9694,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-271122E453",
-    "tesisAdi": "Büyükşehir Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-DF2BD60B49",
+    "tesisAdi": "Manisa Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Manisa",
@@ -9720,7 +9745,7 @@
    },
    "properties": {
     "tesisId": "KM-C52FCDE555",
-    "tesisAdi": "Gördes Ataman-Koç Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisAdi": "Gördes Ataman - Koç Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Manisa",
@@ -9839,13 +9864,38 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     40.72513,
+     37.32098
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-7F7C1477D5",
+    "tesisAdi": "Artuklu Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Mardin",
+    "ilce": "Artuklu",
+    "adres": "",
+    "telefon": "0482 213 70 80",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "ilce"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      40.269883,
      37.364698
     ]
    },
    "properties": {
-    "tesisId": "KM-303DFCCF4C",
-    "tesisAdi": "Prof. Dr. Aydın Ayaydın Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-343CD669F2",
+    "tesisAdi": "Derik Prof. Dr. Aydın Ayaydın Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Mardin",
@@ -9902,31 +9952,6 @@
     "ilce": "Mazıdağı",
     "adres": "",
     "telefon": "0482 511 14 14",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     41.426142,
-     37.115831
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-6D7CE133C8",
-    "tesisAdi": "Artuklu Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Mardin",
-    "ilce": "Merkez",
-    "adres": "",
-    "telefon": "0482 213 70 80",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -10244,6 +10269,31 @@
     ]
    },
    "properties": {
+    "tesisId": "KM-DBE2FC8D72",
+    "tesisAdi": "Silifke Taşucu Lütfi Elvan Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Mersin",
+    "ilce": "Silifke",
+    "adres": "",
+    "telefon": "0324 741 44 66",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "ilce"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.926037,
+     36.377817
+    ]
+   },
+   "properties": {
     "tesisId": "KM-1EEF0987D6",
     "tesisAdi": "Silifke Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
@@ -10314,38 +10364,13 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     33.881303,
-     36.319646
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-A56D4F1512",
-    "tesisAdi": "Silifke Taşucu Lütfi Elvan Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Mersin",
-    "ilce": "Taşucu",
-    "adres": "",
-    "telefon": "0324 741 44 66",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      34.592449,
      36.782277
     ]
    },
    "properties": {
-    "tesisId": "KM-1C7628C465",
-    "tesisAdi": "Suphi Öner Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-F44D75B9FC",
+    "tesisAdi": "Mersin Suphi Öner Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Mersin",
@@ -10619,8 +10644,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-16F92C78C8",
-    "tesisAdi": "BulanıkÖğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-6AD3DF10A5",
+    "tesisAdi": "Bulanık Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Muş",
@@ -10694,8 +10719,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-BB7EFD3A2A",
-    "tesisAdi": "Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-984B590C84",
+    "tesisAdi": "Muş Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Muş",
@@ -10819,8 +10844,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-8F8532C157",
-    "tesisAdi": "Hacıbektaş Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-5FBCBF66BA",
+    "tesisAdi": "Hacıbektaş Sabancı Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Nevşehir",
@@ -10844,8 +10869,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-9983EA1015",
-    "tesisAdi": "Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-6908238BFE",
+    "tesisAdi": "Nevşehir Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Nevşehir",
@@ -11164,6 +11189,31 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     37.408276,
+     40.829257
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-039EACB6C7",
+    "tesisAdi": "Ordu Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Ordu",
+    "ilce": "Büyükşehir",
+    "adres": "",
+    "telefon": "0452 225 43 58",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "il"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      37.500221,
      41.030881
     ]
@@ -11202,31 +11252,6 @@
     "ilce": "Korgan",
     "adres": "",
     "telefon": "0452 671 30 25",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     37.772702,
-     40.463372
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-6D020C8B09",
-    "tesisAdi": "Merkez Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Ordu",
-    "ilce": "Merkez",
-    "adres": "",
-    "telefon": "0452 225 43 58",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -11326,7 +11351,7 @@
     "il": "Osmaniye",
     "ilce": "Düziçi",
     "adres": "",
-    "telefon": "0537 607 00 17",
+    "telefon": "0328 876 15 44",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -11444,8 +11469,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-7AA5A4D3D6",
-    "tesisAdi": "Fındıklı Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-D532970842",
+    "tesisAdi": "Fındıklı Sabancı Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Rize",
@@ -11519,8 +11544,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-FB7765AB26",
-    "tesisAdi": "Rize Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-3D0D7C737B",
+    "tesisAdi": "Rize Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Rize",
@@ -11689,69 +11714,19 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     30.624611,
-     40.681419
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-EC75D93D11",
-    "tesisAdi": "Akyazı Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Sakarya",
-    "ilce": "Akyazı",
-    "adres": "",
-    "telefon": "0264 418 14 96",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      30.693046,
      41.110464
     ]
    },
    "properties": {
-    "tesisId": "KM-6E0904D57C",
-    "tesisAdi": "Sakarya Büyükşehir Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-32A0F54CC6",
+    "tesisAdi": "Büyükşehir Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Sakarya",
     "ilce": "Büyükşehir",
     "adres": "",
     "telefon": "0264 277 37 69",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     30.745273,
-     40.795503
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-D96A30401C",
-    "tesisAdi": "Hendek Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Sakarya",
-    "ilce": "Hendek",
-    "adres": "",
-    "telefon": "0264 614 79 55",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -11776,7 +11751,7 @@
     "il": "Sakarya",
     "ilce": "Karasu",
     "adres": "",
-    "telefon": "0264 718 11 26",
+    "telefon": "0264 718 45 54",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -11914,6 +11889,31 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     36.270465,
+     41.332259
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-E40CCE72BB",
+    "tesisAdi": "Atakum Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Samsun",
+    "ilce": "Atakum",
+    "adres": "",
+    "telefon": "",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "ilce"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      35.902478,
      41.566595
     ]
@@ -11926,7 +11926,7 @@
     "il": "Samsun",
     "ilce": "Bafra",
     "adres": "",
-    "telefon": "0362 537 29 28",
+    "telefon": "0362 537 29 38",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -11944,8 +11944,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-5AC405CCA5",
-    "tesisAdi": "Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-616EDD7AEF",
+    "tesisAdi": "Samsun Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Samsun",
@@ -12101,7 +12101,7 @@
     "il": "Samsun",
     "ilce": "Terme",
     "adres": "",
-    "telefon": "0362 876 24 11",
+    "telefon": "0362 503 55 59",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -12269,8 +12269,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-FE36495AA1",
-    "tesisAdi": "Merkez Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-6BE788E513",
+    "tesisAdi": "Siirt Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Siirt",
@@ -12339,31 +12339,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     42.029931,
-     38.061793
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-C65AD27A4B",
-    "tesisAdi": "Şirvan Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Siirt",
-    "ilce": "Şirvan",
-    "adres": "",
-    "telefon": "0484 511 21 42",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      34.588309,
      41.946072
     ]
@@ -12394,8 +12369,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-FC689098B0",
-    "tesisAdi": "Boyabat Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-5BEFEEFE5F",
+    "tesisAdi": "Boyabat İnönü Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Sinop",
@@ -12694,8 +12669,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-E0B56DD0CA",
-    "tesisAdi": "Koyulhisar Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-DF72C91EF8",
+    "tesisAdi": "Koyulhisar İsmet Yılmaz Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Sivas",
@@ -12869,8 +12844,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-C9794245EA",
-    "tesisAdi": "ŞarkışlaÖğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-1330F16A36",
+    "tesisAdi": "Şarkışla Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Sivas",
@@ -12902,31 +12877,6 @@
     "ilce": "Hayrabolu",
     "adres": "",
     "telefon": "0282 315 13 33",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     26.90238,
-     40.893082
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-800C56C77F",
-    "tesisAdi": "Malkara Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Tekirdağ",
-    "ilce": "Malkara",
-    "adres": "",
-    "telefon": "0282 427 44 12",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -13051,7 +13001,7 @@
     "il": "Tokat",
     "ilce": "Erbaa",
     "adres": "",
-    "telefon": "0356 715 17 11",
+    "telefon": "0356 715 27 35",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -13194,8 +13144,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-C9AB0C37F7",
-    "tesisAdi": "Hakkı Zeki Başaran Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-C0D44D5220",
+    "tesisAdi": "Akçaabat Hakkı Zeki Başaran Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Trabzon",
@@ -13314,6 +13264,31 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     39.730146,
+     41.00546
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-084C8D97A7",
+    "tesisAdi": "Trabzon Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Trabzon",
+    "ilce": "Büyükşehir",
+    "adres": "",
+    "telefon": "0462 322 36 57",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "il"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      39.426109,
      40.873831
     ]
@@ -13327,31 +13302,6 @@
     "ilce": "Düzköy",
     "adres": "",
     "telefon": "0462 811 26 31",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     39.6119,
-     40.813565
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-F0F4D8EEAA",
-    "tesisAdi": "Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Trabzon",
-    "ilce": "Merkez",
-    "adres": "",
-    "telefon": "0462 322 36 57",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -13420,7 +13370,7 @@
    },
    "properties": {
     "tesisId": "KM-2C06421A25",
-    "tesisAdi": "Sürmene İnci Hamitcan Aksoy Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisAdi": "Sürmene İnci-Hamitcan Aksoy Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Trabzon",
@@ -13451,7 +13401,7 @@
     "il": "Trabzon",
     "ilce": "Tonya",
     "adres": "",
-    "telefon": "0462 881 25 32",
+    "telefon": "0462 881 13 61",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -13544,8 +13494,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-0A174ADCCC",
-    "tesisAdi": "Şehit Öğrtemen Necmettin Yılmaz Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-DC8EDB17F5",
+    "tesisAdi": "Tunceli Şehit Öğretmen Necmettin Yılmaz Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Tunceli",
@@ -13794,8 +13744,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-172FB6085D",
-    "tesisAdi": "Mev Deprem Şehitleri Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-6496B59B66",
+    "tesisAdi": "Erciş Milli Eğitim Vakfı Deprem Şehitleri Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Van",
@@ -13876,7 +13826,7 @@
     "il": "Van",
     "ilce": "Gürpınar",
     "adres": "",
-    "telefon": "0432 551 23 21",
+    "telefon": "0554 260 50 84",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -13919,8 +13869,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-5FBFAE8B22",
-    "tesisAdi": "Saray Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-9DD4597AD3",
+    "tesisAdi": "Şehit Vedat Dolançay Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Van",
@@ -13944,8 +13894,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-8EBA0ACADB",
-    "tesisAdi": "İskele Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-C33C092377",
+    "tesisAdi": "Tuşba İskele Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Van",
@@ -14019,8 +13969,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-1ADFFBB288",
-    "tesisAdi": "ÖzalpÖğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-1BF013A398",
+    "tesisAdi": "Özalp Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Van",
@@ -14045,7 +13995,7 @@
    },
    "properties": {
     "tesisId": "KM-219F2885B5",
-    "tesisAdi": "Van Şişli Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisAdi": "Van-Şişli Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Van",
@@ -14094,8 +14044,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-F49C3ACE5B",
-    "tesisAdi": "Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-885B705C73",
+    "tesisAdi": "Yalova Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Yalova",
@@ -14169,8 +14119,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-EE2A687F59",
-    "tesisAdi": "75. Yıl Aydıncık Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-E743C26055",
+    "tesisAdi": "Aydıncık Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Yozgat",
@@ -14219,8 +14169,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-53FF1F9ACF",
-    "tesisAdi": "KadışehriÖğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-01B9149AE0",
+    "tesisAdi": "Kadışehri Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Yozgat",
@@ -14244,8 +14194,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-90606B83FF",
-    "tesisAdi": "Yozgat Öğretmenevi ve Akşam Sanat Okulu İktisadi İşletmesi",
+    "tesisId": "KM-4738160FF8",
+    "tesisAdi": "Yozgat Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Yozgat",
@@ -14376,7 +14326,7 @@
     "il": "Yozgat",
     "ilce": "Yenifakılı",
     "adres": "",
-    "telefon": "0354 612 18 14",
+    "telefon": "0354 612 12 02",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -14544,8 +14494,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-7DB7D6B978",
-    "tesisAdi": "Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-B917307B7F",
+    "tesisAdi": "Zonguldak Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Zonguldak",
@@ -14594,8 +14544,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-34F2F54CA0",
-    "tesisAdi": "Çaycuma-Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-1FABA3A8DF",
+    "tesisAdi": "Çaycuma Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Zonguldak",
@@ -14619,8 +14569,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-4890356407",
-    "tesisAdi": "Ayvacık Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-C246BC7CCE",
+    "tesisAdi": "Ayvacık Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Çanakkale",
@@ -14644,8 +14594,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-E1415080A9",
-    "tesisAdi": "Bayramiç Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-8C1A1BC943",
+    "tesisAdi": "Bayramiç Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Çanakkale",
@@ -14664,24 +14614,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     26.927829,
-     40.054989
+     26.359097,
+     40.185214
     ]
    },
    "properties": {
-    "tesisId": "KM-24C67028B4",
-    "tesisAdi": "EceabatSabancı Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-8ACE4F902A",
+    "tesisAdi": "Eceabat Sabancı Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Çanakkale",
-    "ilce": "Eceabaat",
+    "ilce": "Eceabat",
     "adres": "",
     "telefon": "0286 814 14 99",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
     "not": "",
-    "konumKaynagi": "il"
+    "konumKaynagi": "ilce"
    }
   },
   {
@@ -14694,8 +14644,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-825B97A61A",
-    "tesisAdi": "Ezine Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-54109BCBA2",
+    "tesisAdi": "Ezine Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Çanakkale",
@@ -14714,38 +14664,13 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     26.672254,
-     40.405406
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-3BCAD03755",
-    "tesisAdi": "Gelibolu Öğretmen Evi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Çanakkale",
-    "ilce": "Gelibolu",
-    "adres": "",
-    "telefon": "0286 566 18 10",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      25.908462,
      40.200387
     ]
    },
    "properties": {
-    "tesisId": "KM-DF8384B55B",
-    "tesisAdi": "Gökçeada Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-67B99E14DF",
+    "tesisAdi": "Gökçeada Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Çanakkale",
@@ -14764,44 +14689,19 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     26.684597,
-     40.344367
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-E91A090F38",
-    "tesisAdi": "Lapseki Öğretmen Evi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Çanakkale",
-    "ilce": "Lapseki",
-    "adres": "",
-    "telefon": "0286 512 15 04",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      26.402889,
      40.146271
     ]
    },
    "properties": {
-    "tesisId": "KM-EE991832C6",
-    "tesisAdi": "Öğretmen Evi ve Akşam Sanat Okulu",
+    "tesisId": "KM-BF40646A69",
+    "tesisAdi": "Çanakkale Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Çanakkale",
     "ilce": "Merkez",
     "adres": "",
-    "telefon": "0286 213 78 31",
+    "telefon": "0286 217 48 68",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -15269,8 +15169,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-D3E007CAA6",
-    "tesisAdi": "Burgazada Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-78C80A5363",
+    "tesisAdi": "Adalar Burgazada Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "İstanbul",
@@ -15294,8 +15194,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-441ECB0E3A",
-    "tesisAdi": "Asım ve Nurhan Kocabıyık Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-D5C5AE8813",
+    "tesisAdi": "Avcılar Asım ve Nurhan Kocabıyık Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "İstanbul",
@@ -15369,8 +15269,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-56542CBF43",
-    "tesisAdi": "Sabancı Öğretmenevi ve Akşam Akşam Sanat Okulu",
+    "tesisId": "KM-C19910DCA1",
+    "tesisAdi": "Beykoz Sabancı Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "İstanbul",
@@ -15544,8 +15444,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-E453C71A5F",
-    "tesisAdi": "Cankurtaran Öğretmenevi ve Akşam Sanat Ok",
+    "tesisId": "KM-C88C4A8EFE",
+    "tesisAdi": "Cankurtaran Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "İstanbul",
@@ -15594,8 +15494,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-F330FEA4F2",
-    "tesisAdi": "Şehit Fethi Sekin Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-85D6931944",
+    "tesisAdi": "Küçükçekmece Şehit Fethi Sekin Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "İstanbul",
@@ -15769,14 +15669,14 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-041C4861F9",
-    "tesisAdi": "Adile Sultan Kasrı Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-E37082CA63",
+    "tesisAdi": "Üsküdar Adile Sultan Kasrı Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "İstanbul",
     "ilce": "Üsküdar",
     "adres": "",
-    "telefon": "0216 325 64 44",
+    "telefon": "0 507 056 43 43",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -15844,8 +15744,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-C08733E80C",
-    "tesisAdi": "Şişli Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-AB69D24CFB",
+    "tesisAdi": "Nişantaşı Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "İstanbul",
@@ -16044,8 +15944,8 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-0E8505EF78",
-    "tesisAdi": "Alaçatı Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-E2D059D644",
+    "tesisAdi": "Çeşme Alaçatı Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "İzmir",
@@ -16139,6 +16039,31 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     39.040817,
+     37.25952
+    ]
+   },
+   "properties": {
+    "tesisId": "KM-2FAE8D8613",
+    "tesisAdi": "Şanlıurfa Öğretmenevi ve Akşam Sanat Okulu",
+    "bakanlik": "Millî Eğitim Bakanlığı",
+    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
+    "il": "Şanlıurfa",
+    "ilce": "Büyükşehir",
+    "adres": "",
+    "telefon": "0414 315 78 73",
+    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
+    "kaynakKodu": "meb_dhgm",
+    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
+    "not": "",
+    "konumKaynagi": "il"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      40.05141,
      36.843323
     ]
@@ -16201,7 +16126,7 @@
     "il": "Şanlıurfa",
     "ilce": "Harran",
     "adres": "",
-    "telefon": "0414 441 24 26",
+    "telefon": "",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
@@ -16219,39 +16144,14 @@
     ]
    },
    "properties": {
-    "tesisId": "KM-152A1F029B",
-    "tesisAdi": "Karaköprü Onikilier Öğretmenevi ve Akşam Sanat Okulu",
+    "tesisId": "KM-89554F753A",
+    "tesisAdi": "Karaköprü Onikiler Öğretmenevi ve Akşam Sanat Okulu",
     "bakanlik": "Millî Eğitim Bakanlığı",
     "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
     "il": "Şanlıurfa",
     "ilce": "Karaköprü",
     "adres": "",
     "telefon": "0414 347 20 30",
-    "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
-    "kaynakKodu": "meb_dhgm",
-    "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
-    "not": "",
-    "konumKaynagi": "ilce"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     39.038328,
-     36.865466
-    ]
-   },
-   "properties": {
-    "tesisId": "KM-E676D59358",
-    "tesisAdi": "Şanlıurfa Büyükşehir Öğretmenevi ve Akşam Sanat Okulu",
-    "bakanlik": "Millî Eğitim Bakanlığı",
-    "birim": "Bakanlık (Merkez) - Öğretmenevi Ağı (Tam Liste)",
-    "il": "Şanlıurfa",
-    "ilce": "Merkez",
-    "adres": "",
-    "telefon": "0414 315 78 73",
     "kaynakUrl": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx (RESMİ)",
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
