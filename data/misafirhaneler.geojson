@@ -1906,7 +1906,7 @@
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
     "not": "",
-    "konumKaynagi": "il"
+    "konumKaynagi": "ilce"
    }
   },
   {
@@ -4539,8 +4539,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     40.236354,
-     37.916222
+     40.174535,
+     37.926837
     ]
    },
    "properties": {
@@ -4556,7 +4556,7 @@
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
     "not": "",
-    "konumKaynagi": "il"
+    "konumKaynagi": "ilce"
    }
   },
   {
@@ -13264,8 +13264,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     39.730146,
-     41.00546
+     39.751492,
+     40.99177
     ]
    },
    "properties": {
@@ -13281,7 +13281,7 @@
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
     "not": "",
-    "konumKaynagi": "il"
+    "konumKaynagi": "ilce"
    }
   },
   {
@@ -16039,8 +16039,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     39.040817,
-     37.25952
+     38.791929,
+     37.159624
     ]
    },
    "properties": {
@@ -16056,7 +16056,7 @@
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
     "not": "",
-    "konumKaynagi": "il"
+    "konumKaynagi": "ilce"
    }
   },
   {
