@@ -11189,8 +11189,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     37.408276,
-     40.829257
+     37.906588,
+     40.981401
     ]
    },
    "properties": {
@@ -11206,7 +11206,7 @@
     "kaynakKodu": "meb_dhgm",
     "dogrulama": "OTOMATİK - DHGM resmi listesinden çekildi",
     "not": "",
-    "konumKaynagi": "il"
+    "konumKaynagi": "ilce"
    }
   },
   {
